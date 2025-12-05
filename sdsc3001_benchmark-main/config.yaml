@@ -1,0 +1,11 @@
+model: "/home/wycheun397/qwen3/qwen3-8b-gguf/qwen3-8b.gguf"
+mean_input_tokens: 550
+stddev_input_tokens: 150
+mean_output_tokens: 150
+stddev_output_tokens: 10
+max_num_completed_requests: 100
+timeout: 600
+num_concurrent_requests: 10
+results_dir: results
+llm_api: openai  
+additional_sampling_params: '{"temperature": 0.7, "top_p": 0.9, "max_tokens": 150}'

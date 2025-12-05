@@ -1,0 +1,6 @@
+server:
+  model: "/home/wycheun397/qwen3/qwen3-8b-gguf/qwen3-8b.gguf"
+  dtype: "auto"
+  trust_remote_code: false
+  host: 0.0.0.0
+  port: 8001  # 使用不同的端口以避免冲突
